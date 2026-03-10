@@ -1,0 +1,347 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Mon Site Cinéma</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+color:white;
+background:
+radial-gradient(circle at top, rgba(255,0,0,0.4), transparent 60%),
+linear-gradient(#000,#200000,#000);
+overflow-x:hidden;
+}
+
+/* rideaux */
+
+body:before{
+content:"";
+position:fixed;
+left:0;
+top:0;
+width:120px;
+height:100%;
+background:repeating-linear-gradient(
+90deg,#5c0000,#5c0000 20px,#7a0000 20px,#7a0000 40px);
+z-index:-1;
+}
+
+body:after{
+content:"";
+position:fixed;
+right:0;
+top:0;
+width:120px;
+height:100%;
+background:repeating-linear-gradient(
+90deg,#5c0000,#5c0000 20px,#7a0000 20px,#7a0000 40px);
+z-index:-1;
+}
+
+header{
+text-align:center;
+padding:50px;
+background:linear-gradient(90deg,#000,#3b0000,#000);
+border-bottom:3px solid gold;
+}
+
+header h1{
+font-family:'Cinzel';
+font-size:65px;
+color:gold;
+letter-spacing:6px;
+text-shadow:0 0 20px gold,0 0 40px red;
+margin:0;
+}
+
+.sous{
+margin-top:10px;
+font-size:22px;
+opacity:0.9;
+}
+
+.decor{
+text-align:center;
+font-size:40px;
+margin:20px;
+opacity:0.9;
+}
+
+/* menu */
+
+.menu{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+margin:40px;
+}
+
+.bloc-menu{
+background:linear-gradient(145deg,#000,#3b0000);
+border:2px solid gold;
+padding:20px 40px;
+font-family:'Cinzel';
+font-size:22px;
+border-radius:15px;
+cursor:pointer;
+transition:0.4s;
+box-shadow:0 0 15px rgba(255,215,0,0.3);
+}
+
+.bloc-menu:hover{
+background:linear-gradient(gold,#b8860b);
+color:black;
+transform:scale(1.12);
+box-shadow:0 0 25px gold;
+}
+
+/* contenu */
+
+.contenu{
+display:none;
+padding:40px 12%;
+animation:fade 0.7s;
+}
+
+@keyframes fade{
+from{opacity:0;transform:translateY(20px);}
+to{opacity:1;}
+}
+
+.section{
+background:linear-gradient(160deg,#0a0a0a,#2a0000);
+padding:35px;
+border-radius:18px;
+margin-bottom:40px;
+border:1px solid gold;
+box-shadow:0 0 30px rgba(255,215,0,0.2);
+}
+
+.section h2{
+font-family:'Cinzel';
+color:gold;
+font-size:32px;
+}
+
+.section p{
+line-height:1.8;
+font-size:17px;
+}
+
+img{
+width:230px;
+border-radius:12px;
+margin-top:15px;
+border:2px solid gold;
+box-shadow:0 0 20px rgba(255,215,0,0.6);
+}
+
+footer{
+text-align:center;
+padding:25px;
+background:black;
+border-top:2px solid gold;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>MON SITE DE RÊVE</h1>
+
+<div class="sous">🎬 Univers du Cinéma 🎬</div>
+
+<div class="decor">
+🎥 🎞 🍿 🏆 🎬 ⭐ 🎬 🍿 🎥 🎞 ⭐ 🎬 🍿 🎥 🏆 🎞 🎬
+</div>
+
+</header>
+
+<div class="menu">
+
+<div class="bloc-menu" onclick="ouvrir('acteurs')">🎭 Mes Acteurs</div>
+
+<div class="bloc-menu" onclick="ouvrir('cinema')">🎬 Pourquoi le Cinéma</div>
+
+<div class="bloc-menu" onclick="ouvrir('films')">🍿 Mes Films</div>
+
+<div class="bloc-menu" onclick="ouvrir('avis')">🏆 Mon Avis</div>
+
+</div>
+
+<!-- ACTEURS -->
+
+<div id="acteurs" class="contenu">
+
+<div class="section">
+<h2>Angelina Jolie</h2>
+<p>
+Angelina Jolie est l’une des actrices les plus célèbres du cinéma international. Elle est connue pour ses rôles dans des films d’action comme Tomb Raider mais aussi dans des films plus dramatiques. Son talent lui a permis de remporter plusieurs récompenses importantes dont un Oscar. En dehors du cinéma elle est également engagée dans de nombreuses actions humanitaires et travaille avec les Nations Unies pour aider les réfugiés dans différentes régions du monde.
+</p>
+</div>
+
+<div class="section">
+<h2>Pierre Niney</h2>
+<p>
+Pierre Niney est un acteur français très talentueux. Il a commencé sa carrière au théâtre et est devenu l’un des plus jeunes acteurs à rejoindre la célèbre Comédie-Française. Il est ensuite devenu très populaire grâce à ses rôles au cinéma. Il peut jouer aussi bien dans des comédies comme Five que dans des thrillers comme Boîte Noire. Son jeu d’acteur est souvent salué pour son réalisme et sa capacité à transmettre des émotions.
+</p>
+</div>
+
+<div class="section">
+<h2>Leonardo DiCaprio</h2>
+<p>
+Leonardo DiCaprio est l’un des acteurs les plus connus au monde. Il est devenu célèbre grâce au film Titanic qui a marqué toute une génération. Il a ensuite joué dans de nombreux films à succès comme Inception, The Wolf of Wall Street ou encore The Revenant pour lequel il a remporté l’Oscar du meilleur acteur. Il est également très engagé dans la protection de l’environnement.
+</p>
+</div>
+
+<div class="section">
+<h2>Jessica Alba</h2>
+<p>
+Jessica Alba est une actrice américaine très connue pour ses rôles dans des films d’action et de science-fiction. Elle a commencé sa carrière très jeune et est devenue populaire grâce à la série Dark Angel. Elle a ensuite joué dans des films comme Fantastic Four et Sin City. Aujourd’hui elle est également une femme d’affaires très influente.
+</p>
+</div>
+
+<div class="section">
+<h2>Blake Lively</h2>
+<p>
+Blake Lively est devenue célèbre grâce à la série Gossip Girl dans laquelle elle jouait Serena van der Woodsen. Elle est ensuite apparue dans plusieurs films à succès comme The Shallows ou The Age of Adaline. Elle est également très connue dans le monde de la mode et participe régulièrement à de grands événements internationaux.
+</p>
+</div>
+
+<div class="section">
+<h2>Timothée Chalamet</h2>
+<p>
+Timothée Chalamet est l’un des acteurs les plus populaires de la nouvelle génération du cinéma. Il s’est fait connaître grâce au film Call Me By Your Name. Il a ensuite joué dans de nombreux films importants comme Dune ou Wonka. Son style et son jeu d’acteur très naturel lui ont permis de devenir une grande star mondiale.
+</p>
+</div>
+
+</div>
+
+<!-- CINEMA -->
+
+<div id="cinema" class="contenu">
+
+<div class="section">
+<h2>Une Évasion Totale</h2>
+<p>
+Le cinéma me permet de voyager dans des univers différents sans quitter ma place. Quand je regarde un film je peux découvrir des mondes imaginaires, des aventures extraordinaires ou encore des histoires inspirées de faits réels. C’est une manière de s’évader et de vivre des expériences incroyables à travers les personnages.
+</p>
+</div>
+
+<div class="section">
+<h2>Des Émotions Fortes</h2>
+<p>
+Le cinéma est aussi un moyen très puissant de ressentir des émotions. Un film peut nous faire rire, pleurer, réfléchir ou nous tenir en haleine pendant toute sa durée. La musique, la mise en scène et le jeu des acteurs permettent de créer des moments très intenses pour les spectateurs.
+</p>
+</div>
+
+<div class="section">
+<h2>L'actualité du cinéma</h2>
+<p>
+Le cinéma continue d’évoluer chaque année avec de nouveaux films, de nouvelles technologies et de nouveaux acteurs. Les grandes cérémonies comme les Oscars ou le Festival de Cannes récompensent les meilleurs films et les meilleures performances. Aujourd’hui le cinéma est également très présent sur les plateformes de streaming comme Netflix ou Disney+, ce qui permet de découvrir encore plus de films.
+</p>
+</div>
+
+</div>
+
+<!-- FILMS -->
+
+<div id="films" class="contenu">
+
+<div class="section">
+
+<h2>Mes Films Favoris</h2>
+
+<p>
+
+🎬 Tomb Raider — Un film d’aventure spectaculaire avec une héroïne courageuse qui explore des temples anciens et résout des mystères.
+
+<br><br>
+
+🎬 Maléfique — Une version différente du célèbre conte de La Belle au bois dormant qui montre l’histoire du point de vue du personnage considéré comme la méchante.
+
+<br><br>
+
+🎬 Mr & Mrs Smith — Un film d’action et d’humour qui raconte l’histoire d’un couple d’espions qui découvrent qu’ils travaillent secrètement l’un contre l’autre.
+
+<br><br>
+
+🎬 Le Comte de Monte-Cristo — Une grande histoire de vengeance inspirée du célèbre roman d’Alexandre Dumas.
+
+<br><br>
+
+🎬 Five — Une comédie française moderne qui raconte la vie d’un groupe d’amis à Paris.
+
+<br><br>
+
+🎬 Boîte Noire — Un thriller captivant qui suit une enquête autour d’un mystérieux crash d’avion.
+
+<br><br>
+
+🎬 Dune — Un film de science-fiction spectaculaire avec des paysages impressionnants et une histoire épique.
+
+</p>
+
+</div>
+
+</div>
+
+<!-- AVIS -->
+
+<div id="avis" class="contenu">
+
+<div class="section">
+
+<h2>Mon Opinion</h2>
+
+<p>
+Pour moi le cinéma est l’un des arts les plus fascinants. Il combine plusieurs formes artistiques comme la musique, la photographie, l’écriture et le jeu d’acteur. C’est cette combinaison qui permet de créer des films capables de toucher des millions de spectateurs dans le monde.
+<br><br>
+Les acteurs jouent un rôle essentiel car ils donnent vie aux personnages et rendent les histoires crédibles. Un bon acteur peut transformer une simple histoire en une expérience très forte pour le spectateur.
+<br><br>
+Le cinéma peut aussi transmettre des messages importants sur la société, l’histoire ou l’environnement. Il peut divertir mais aussi faire réfléchir et inspirer les gens.
+</p>
+
+</div>
+
+</div>
+
+<footer>
+
+© 2026 — Mon Site Cinéma 🎬
+
+</footer>
+
+<script>
+
+function ouvrir(id){
+
+var contenus=document.querySelectorAll(".contenu");
+
+contenus.forEach(function(c){
+c.style.display="none";
+});
+
+document.getElementById(id).style.display="block";
+
+}
+
+window.onload=function(){
+ouvrir("acteurs");
+}
+
+</script>
+
+</body>
+</html>

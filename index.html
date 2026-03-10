@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head> 
+<meta charset="UTF-8">
+	<title> Site de Noémie Vanhoute </title>	
+	<link rel="stylesheet" href="style.css" type="text/css" />
+</head>
+
+<body>
+	<div id="entete-de-page"> 
+		<p> Site de Noémie Vanhoute <br/> </p>
+	</div> 
+	
+	<table id="bloc-menu" border="1">
+	<tr>
+<th><a href="index.html"> Accueil </a></th>
+		<th><a href="productions.html">Productions scolaires</a></th>
+		<th><a href="passions.html">Mes passions</a></th>
+		<th><a href="videos.html">Mes vidéos</a></th>
+		<th><a href="site.html">Mon site de reve</a></th>
+		
+		
+	</tr>
+	</table> <br/> 
+	
+	<div class="presentation">
+  <img src="avatar.png" alt="ceci est mon avatar" class="arrondie">
+
+  <div class="texte-presentation">
+    <h2>Je suis Noémie Vanhoute</h2>
+    <p>
+Je suis élève en classe de seconde au Lycée Sacré Cœur et je m'appelle Noémie Vanhoute, j'ai 15 ans. 
+Dans la vie, j’aime particulièrement passer du temps avec ma famille et mes amis, voyager pour découvrir de nouvelles cultures et lire, surtout des livres de philosophie . 
+
+Je m’intéresse énormément à la mode : les défilés, les maisons de luxe, la création et l’histoire des grandes marques me passionnent. J’aime les tendances et la manière dont un vêtement peut transmettre une émotion ou une idéologie souvent trompeuse . 
+
+Le théâtre et le cinéma occupent aussi une place importante dans ma vie. J’aime exprimer mes émotions, l’interpréter des rôles et la façon dont une histoire peut toucher le public. 
+
+J’ai créé ce site pour partager mes passions, mes inspirations et une partie de mon univers. Ce site me correspond entièrement et reflète ma personnalité, ma créativité et mes centres d’intérêt.
+</p>
+			  </div>
+</div>
+			<!--on ajoute le lien où se trouve la musique -->
+
+<div>
+
+<audio  id="zic" src="music.mp3"></audio>
+<div>
+<a href="javascript:void(0)" onclick="changeState(0)" class="bouton hover">PLAY</a>
+<a href="javascript:void(0)" onclick="changeState(1)" class="bouton">PAUSE</a>
+<a href="javascript:void(0)" onclick="changeState(2)" class="bouton active">STOP</a>
+</div>
+<!--on écrit les variable du script -->
+<script>
+<!--on attribue valeur et fonction de chaque bouton -->
+function changeState(x){
+let boutons = document.querySelectorAll(".bouton");
+let audio = document.querySelector("#zic");
+for(let i =0; i<boutons.length; i++){
+boutons[i].classList.remove("active");
+}
+boutons[x].classList.add("active");
+if(x == 0){
+audio.play();
+}
+if(x == 1){
+audio.pause();
+}
+if(x == 2){
+audio.pause();
+audio.currentTime = 0;
+}
+}
+</script></div>
+		<hr>
+		<div id="infos">
+			<h3> A lire aussi: </h3>
+			
+			<ul
+			<li> <a href="https://etudescreatives.com/ecole/cours-florent/"target="_blanc">Pour commencer l'acting</a> </li>
+				<li><a href="https://lookiero.fr/blog/categorie/conseils-mode-fr" target="_blanc">Blog conseil mode</a> </li>
+				<li><a href="passions.html" target="_blanc">Mes passions</a> </li>
+			</ul>
+		</div>
+	</div> <br/> 
+	
+	<div id="pied-de-page">
+	
+	</div> <br/> 
+
+</body>
+
+</html>
